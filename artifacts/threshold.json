@@ -1,0 +1,9 @@
+{
+  "threshold": 0.3,
+  "coverage": 0.5636242504996669,
+  "accuracy": 0.9491725768321513,
+  "macro_f1": 0.9250037281884456,
+  "weighted_f1": 0.9474307875200995,
+  "num_samples_covered": 846,
+  "total_samples": 1501
+}
