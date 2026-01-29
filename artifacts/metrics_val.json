@@ -1,0 +1,18 @@
+{
+  "validation": {
+    "accuracy": 0.8447701532311792,
+    "macro_f1": 0.8373088551643877,
+    "weighted_f1": 0.8440725828608746,
+    "num_samples": 1501
+  },
+  "training": {
+    "accuracy": 0.9475417548812044,
+    "num_samples": 8502,
+    "training_time_sec": 1.808650016784668
+  },
+  "model_info": {
+    "vocabulary_size": 9214,
+    "num_classes": 77,
+    "model_type": "TF-IDF + LogisticRegression"
+  }
+}
